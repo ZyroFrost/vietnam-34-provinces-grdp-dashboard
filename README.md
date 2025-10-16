@@ -1,6 +1,6 @@
 # 🗺️ Vietnam 34 Provinces GRDP Dashboard
 ## 🧩 Overview
-This project analyzes Vietnam's economic performance post-2025 reform, focusing on GRDP, population, and area for 34 provinces. Data was pre-processed in Excel and visualized in Power BI as an interactive single-page dashboard. Additionally, QGIS and AutoCAD were used to merge the 63 original provinces into the new 34-province structure.
+This project analyzes Vietnam's economic indicators (GRDP, population, and area) using the new administrative structure after the 2025 provincial merger, reducing from 63 to 34 provinces. Data was sourced from Wikipedia and visualized in Power BI as an interactive single-page dashboard. Additionally, QGIS and AutoCAD were used to merge the 63 original provinces into the new 34-province structure.
 ## 🔍 Key Insights
 - 📈 GRDP Trends: Tracks regional economic growth and performance.
 - 🌍 Regional Analysis: Compares economic data across 34 provinces.
