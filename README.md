@@ -11,9 +11,9 @@ Performed data preparation and transformation using Power Query Editor in Power 
 - Filtered out irrelevant or incomplete records.
 - Standardize province names and data formats.
 ## ⚙️ Features
-- Dynamic filtering and slicers for deeper insights.
-- Interactive visuals with drill-through capabilities.
-- Clean, user-friendly layout for executive reporting.
+- Customizable region filters to explore specific provinces.
+- Drill-down map navigation for detailed economic insights.
+- Responsive design optimized for quick executive overviews.
 ## 📍 Tools
 - Power BI
 - Power Query
